@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">WeatherApp</string>
+
+    <string name="category_screen_title">Joke Categories</string>
+    <string name="jokes_screen_title">Search jokes</string>
+    <string name="blacklist_label">Blacklist</string>
+    <string name="joke_type_label">Joke type:</string>
+    <string name="number_of_jokes_label">Number of jokes:</string>
+
+
+    <string name="show_all">Show All</string>
+    <string name="joke_error">Joke error</string>
+    <string name="joke_dialog_title_template">%1$s Joke</string>
+    <string name="network_error">Network error</string>
+    <string name="error">Error</string>
+    <string name="weather_screen_title">weather</string>
+</resources>
